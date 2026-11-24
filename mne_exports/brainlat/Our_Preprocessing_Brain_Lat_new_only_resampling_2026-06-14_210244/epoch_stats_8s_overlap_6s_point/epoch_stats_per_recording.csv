@@ -1,0 +1,101 @@
+dataset,id,subject_key,group,diagnosis,epoch_seconds,overlap_seconds,stride_seconds,boundary_mode,reject_by_annotation,status,message,sfreq_hz,recording_seconds,n_boundaries,candidate_epochs,retained_epochs,dropped_epochs,retention_pct,unique_retained_seconds,unique_coverage_pct
+brainlat,1,brainlat:sub-30001,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,312.4453125,0.0,153.0,153.0,0.0,100.0,312.0,99.85747505813518
+brainlat,2,brainlat:sub-30002,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,323.3125,0.0,158.0,158.0,0.0,100.0,322.0,99.59404600811908
+brainlat,3,brainlat:sub-30004,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,285.0078125,0.0,139.0,139.0,0.0,100.0,284.0,99.64639127216907
+brainlat,4,brainlat:sub-30008,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,314.3203125,0.0,154.0,154.0,0.0,100.0,314.0,99.89809360475232
+brainlat,5,brainlat:sub-30009,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,404.3671875,0.0,199.0,199.0,0.0,100.0,404.0,99.90919453621592
+brainlat,6,brainlat:sub-30011,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,141.25,0.0,67.0,67.0,0.0,100.0,140.0,99.11504424778761
+brainlat,7,brainlat:sub-30012,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,227.765625,0.0,110.0,110.0,0.0,100.0,226.0,99.2248062015504
+brainlat,8,brainlat:sub-30013,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,370.6484375,0.0,182.0,182.0,0.0,100.0,370.0,99.82505322176085
+brainlat,9,brainlat:sub-30015,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,161.609375,0.0,77.0,77.0,0.0,100.0,160.0,99.00415740114087
+brainlat,10,brainlat:sub-30017,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,249.8515625,0.0,121.0,121.0,0.0,100.0,248.0,99.25893499265189
+brainlat,11,brainlat:sub-30018,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,423.796875,0.0,208.0,208.0,0.0,100.0,422.0,99.57600560409985
+brainlat,12,brainlat:sub-30020,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,345.4140625,0.0,169.0,169.0,0.0,100.0,344.0,99.5906181439848
+brainlat,13,brainlat:sub-30022,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,416.4296875,0.0,205.0,205.0,0.0,100.0,416.0,99.89681631427875
+brainlat,14,brainlat:sub-30026,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,396.40625,0.0,195.0,195.0,0.0,100.0,396.0,99.89751675206938
+brainlat,15,brainlat:sub-30029,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,454.7109375,0.0,224.0,224.0,0.0,100.0,454.0,99.84365067092762
+brainlat,16,brainlat:sub-30031,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,412.6015625,0.0,203.0,203.0,0.0,100.0,412.0,99.85420256376271
+brainlat,17,brainlat:sub-30003,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,438.3984375,0.0,216.0,216.0,0.0,100.0,438.0,99.90911520983694
+brainlat,18,brainlat:sub-30006,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,620.265625,0.0,307.0,307.0,0.0,100.0,620.0,99.95717560520946
+brainlat,19,brainlat:sub-30010,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,472.8125,0.0,233.0,233.0,0.0,100.0,472.0,99.82815598149372
+brainlat,20,brainlat:sub-30014,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,545.171875,0.0,269.0,269.0,0.0,100.0,544.0,99.7850448539738
+brainlat,21,brainlat:sub-30016,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,481.5234375,0.0,237.0,237.0,0.0,100.0,480.0,99.68362131905573
+brainlat,22,brainlat:sub-30021,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,361.84375,0.0,177.0,177.0,0.0,100.0,360.0,99.49045686155972
+brainlat,23,brainlat:sub-30023,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,165.75,0.0,79.0,79.0,0.0,100.0,164.0,98.94419306184012
+brainlat,24,brainlat:sub-30019,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,527.828125,0.0,260.0,260.0,0.0,100.0,526.0,99.65365146088038
+brainlat,25,brainlat:sub-30024,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,568.015625,0.0,281.0,281.0,0.0,100.0,568.0,99.99724919538966
+brainlat,26,brainlat:sub-30025,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,607.3984375,0.0,300.0,300.0,0.0,100.0,606.0,99.76976603598852
+brainlat,27,brainlat:sub-30027,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,677.7421875,0.0,335.0,335.0,0.0,100.0,676.0,99.7429424444675
+brainlat,28,brainlat:sub-30028,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,579.1015625,0.0,286.0,286.0,0.0,100.0,578.0,99.80978077571669
+brainlat,29,brainlat:sub-30033,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,498.8984375,0.0,246.0,246.0,0.0,100.0,498.0,99.81991575189089
+brainlat,30,brainlat:sub-30035,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,414.5703125,0.0,204.0,204.0,0.0,100.0,414.0,99.86243286535381
+brainlat,31,brainlat:sub-30034,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,580.21875,0.0,287.0,287.0,0.0,100.0,580.0,99.96229870199817
+brainlat,32,brainlat:sub-30005,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,581.515625,0.0,287.0,287.0,0.0,100.0,580.0,99.73936641857216
+brainlat,33,brainlat:sub-30007,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,505.453125,0.0,249.0,249.0,0.0,100.0,504.0,99.71251043308912
+brainlat,34,brainlat:sub-30030,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,498.4453125,0.0,246.0,246.0,0.0,100.0,498.0,99.9106597075281
+brainlat,35,brainlat:sub-30032,A,AD,8.0,6.0,2.0,point,True,ok,,128.0,560.28125,0.0,277.0,277.0,0.0,100.0,560.0,99.94980199676502
+brainlat,36,brainlat:sub-20001,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,591.828125,0.0,292.0,292.0,0.0,100.0,590.0,99.69110542017583
+brainlat,37,brainlat:sub-20003,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,461.7265625,0.0,227.0,227.0,0.0,100.0,460.0,99.62606385678754
+brainlat,38,brainlat:sub-20006,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,196.390625,0.0,95.0,95.0,0.0,100.0,196.0,99.80109793937466
+brainlat,39,brainlat:sub-20009,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,240.4140625,0.0,117.0,117.0,0.0,100.0,240.0,99.82777109804049
+brainlat,40,brainlat:sub-20010,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,268.4921875,0.0,131.0,131.0,0.0,100.0,268.0,99.81668461023656
+brainlat,41,brainlat:sub-20012,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,313.3125,0.0,153.0,153.0,0.0,100.0,312.0,99.58108916816278
+brainlat,42,brainlat:sub-20013,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,70.609375,0.0,32.0,32.0,0.0,100.0,70.0,99.13697720734676
+brainlat,43,brainlat:sub-20014,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,224.609375,0.0,109.0,109.0,0.0,100.0,224.0,99.72869565217391
+brainlat,44,brainlat:sub-20015,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,470.3984375,0.0,232.0,232.0,0.0,100.0,470.0,99.91529786916011
+brainlat,45,brainlat:sub-20016,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,426.40625,0.0,210.0,210.0,0.0,100.0,426.0,99.9047270062294
+brainlat,46,brainlat:sub-20017,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,282.6484375,0.0,138.0,138.0,0.0,100.0,282.0,99.77058514607921
+brainlat,47,brainlat:sub-20018,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,452.6015625,0.0,223.0,223.0,0.0,100.0,452.0,99.86708784285295
+brainlat,48,brainlat:sub-20019,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,411.546875,0.0,202.0,202.0,0.0,100.0,410.0,99.62413151600289
+brainlat,49,brainlat:sub-20002,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,600.484375,0.0,297.0,297.0,0.0,100.0,600.0,99.91933595274648
+brainlat,50,brainlat:sub-20007,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,440.609375,0.0,217.0,217.0,0.0,100.0,440.0,99.8616972233058
+brainlat,51,brainlat:sub-20005,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,608.4296875,0.0,301.0,301.0,0.0,100.0,608.0,99.92937762426328
+brainlat,52,brainlat:sub-20008,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,371.6640625,0.0,182.0,182.0,0.0,100.0,370.0,99.55226704222984
+brainlat,53,brainlat:sub-20004,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,479.640625,0.0,236.0,236.0,0.0,100.0,478.0,99.65794703065446
+brainlat,54,brainlat:sub-20011,F,FTD,8.0,6.0,2.0,point,True,ok,,128.0,418.59375,0.0,206.0,206.0,0.0,100.0,418.0,99.8581560283688
+brainlat,55,brainlat:sub-10002,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,364.4296875,0.0,179.0,179.0,0.0,100.0,364.0,99.88209316783501
+brainlat,56,brainlat:sub-10003,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,580.65625,0.0,287.0,287.0,0.0,100.0,580.0,99.88698132500942
+brainlat,57,brainlat:sub-10004,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,407.0859375,0.0,200.0,200.0,0.0,100.0,406.0,99.73324121519181
+brainlat,58,brainlat:sub-10006,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,437.2890625,0.0,215.0,215.0,0.0,100.0,436.0,99.70521501438193
+brainlat,59,brainlat:sub-10007,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,357.453125,0.0,175.0,175.0,0.0,100.0,356.0,99.59347816584342
+brainlat,60,brainlat:sub-10009,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,377.0859375,0.0,185.0,185.0,0.0,100.0,376.0,99.71201856340771
+brainlat,61,brainlat:sub-100012,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,345.59375,0.0,169.0,169.0,0.0,100.0,344.0,99.53883714621576
+brainlat,62,brainlat:sub-100015,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,410.1484375,0.0,202.0,202.0,0.0,100.0,410.0,99.96380883445399
+brainlat,63,brainlat:sub-100018,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,362.25,0.0,178.0,178.0,0.0,100.0,362.0,99.93098688750862
+brainlat,64,brainlat:sub-100020,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,328.59375,0.0,161.0,161.0,0.0,100.0,328.0,99.81930575368521
+brainlat,65,brainlat:sub-100022,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,445.6015625,0.0,219.0,219.0,0.0,100.0,444.0,99.64058418219751
+brainlat,66,brainlat:sub-100024,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,496.0625,0.0,245.0,245.0,0.0,100.0,496.0,99.98740078115156
+brainlat,67,brainlat:sub-100026,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,410.8359375,0.0,202.0,202.0,0.0,100.0,410.0,99.7965276589271
+brainlat,68,brainlat:sub-100028,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,288.3671875,0.0,141.0,141.0,0.0,100.0,288.0,99.87266668472813
+brainlat,69,brainlat:sub-100030,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,365.8046875,0.0,179.0,179.0,0.0,100.0,364.0,99.50665271341008
+brainlat,70,brainlat:sub-100031,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,358.15625,0.0,176.0,176.0,0.0,100.0,358.0,99.95637378937265
+brainlat,71,brainlat:sub-100033,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,358.734375,0.0,176.0,176.0,0.0,100.0,358.0,99.79528725118689
+brainlat,72,brainlat:sub-100035,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,268.0859375,0.0,131.0,131.0,0.0,100.0,268.0,99.96794404779251
+brainlat,73,brainlat:sub-100038,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,345.984375,0.0,169.0,169.0,0.0,100.0,344.0,99.42645531319152
+brainlat,74,brainlat:sub-100010,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,602.59375,0.0,298.0,298.0,0.0,100.0,602.0,99.90146761396048
+brainlat,75,brainlat:sub-10008,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,598.296875,0.0,296.0,296.0,0.0,100.0,598.0,99.95037998485284
+brainlat,76,brainlat:sub-100021,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,570.5625,0.0,282.0,282.0,0.0,100.0,570.0,99.90141307919816
+brainlat,77,brainlat:sub-100011,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,604.203125,0.0,299.0,299.0,0.0,100.0,604.0,99.96638133905712
+brainlat,78,brainlat:sub-100013,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,79,brainlat:sub-100016,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,552.2421875,0.0,273.0,273.0,0.0,100.0,552.0,99.95614469421534
+brainlat,80,brainlat:sub-100019,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,81,brainlat:sub-100042,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,82,brainlat:sub-100040,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,83,brainlat:sub-100041,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,84,brainlat:sub-100043,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,591.6015625,0.0,292.0,292.0,0.0,100.0,590.0,99.72928359194454
+brainlat,85,brainlat:sub-100044,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,86,brainlat:sub-100046,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,87,brainlat:sub-100045,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,88,brainlat:sub-100032,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,89,brainlat:sub-10001,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,567.8203125,0.0,280.0,280.0,0.0,100.0,566.0,99.67942103163138
+brainlat,90,brainlat:sub-10005,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,581.359375,0.0,287.0,287.0,0.0,100.0,580.0,99.76617303195636
+brainlat,91,brainlat:sub-100017,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,591.8125,0.0,292.0,292.0,0.0,100.0,590.0,99.69373745907698
+brainlat,92,brainlat:sub-100023,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,93,brainlat:sub-100025,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,94,brainlat:sub-100027,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,95,brainlat:sub-100036,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,96,brainlat:sub-100037,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,544.1640625,0.0,269.0,269.0,0.0,100.0,544.0,99.96985054484372
+brainlat,97,brainlat:sub-100039,C,CN,8.0,6.0,2.0,point,True,unavailable,Subject folder missing,,,,,,,,,
+brainlat,98,brainlat:sub-100014,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,527.375,0.0,260.0,260.0,0.0,100.0,526.0,99.73927470964684
+brainlat,99,brainlat:sub-100029,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,663.3046875,0.0,328.0,328.0,0.0,100.0,662.0,99.80330494799948
+brainlat,100,brainlat:sub-100034,C,CN,8.0,6.0,2.0,point,True,ok,,128.0,590.1953125,0.0,292.0,292.0,0.0,100.0,590.0,99.96690714143888
