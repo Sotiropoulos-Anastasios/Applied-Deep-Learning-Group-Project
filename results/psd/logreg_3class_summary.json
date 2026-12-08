@@ -1,0 +1,111 @@
+{
+ "model": "logreg",
+ "task": "3class",
+ "classes": [
+  "AD",
+  "FTD",
+  "Control"
+ ],
+ "n_subjects": 88,
+ "n_parameters": 20349,
+ "cfg": {
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "batch_size": 32,
+  "max_epochs": 150,
+  "patience": 20,
+  "noise_std": 0.1,
+  "smooth": 5,
+  "min_epochs": 5,
+  "relative": false,
+  "C": 0.01
+ },
+ "seeds": [
+  0
+ ],
+ "mean_over_seeds": {
+  "accuracy": 0.625,
+  "balanced_accuracy": 0.6100005552779165,
+  "macro_f1": 0.6053192215527988
+ },
+ "std_over_seeds": {
+  "accuracy": 0.0,
+  "balanced_accuracy": 0.0,
+  "macro_f1": 0.0
+ },
+ "seed_ensemble": {
+  "accuracy": 0.625,
+  "balanced_accuracy": 0.6100005552779165,
+  "macro_f1": 0.6053192215527988,
+  "confusion": [
+   [
+    22,
+    8,
+    6
+   ],
+   [
+    11,
+    9,
+    3
+   ],
+   [
+    4,
+    1,
+    24
+   ]
+  ]
+ },
+ "mean_val_loss": null,
+ "per_seed": {
+  "0": {
+   "accuracy": 0.625,
+   "balanced_accuracy": 0.6100005552779165,
+   "macro_f1": 0.6053192215527988,
+   "confusion": [
+    [
+     22,
+     8,
+     6
+    ],
+    [
+     11,
+     9,
+     3
+    ],
+    [
+     4,
+     1,
+     24
+    ]
+   ]
+  }
+ },
+ "folds": [
+  {
+   "seed": 0,
+   "fold": 0,
+   "seconds": 7.7
+  },
+  {
+   "seed": 0,
+   "fold": 1,
+   "seconds": 14.3
+  },
+  {
+   "seed": 0,
+   "fold": 2,
+   "seconds": 20.0
+  },
+  {
+   "seed": 0,
+   "fold": 3,
+   "seconds": 11.8
+  },
+  {
+   "seed": 0,
+   "fold": 4,
+   "seconds": 19.7
+  }
+ ],
+ "window_seconds": 120
+}

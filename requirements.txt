@@ -1,0 +1,10 @@
+# Environment used for the PSD + CNN part (psd_cnn/). Python 3.10+.
+mne>=1.8,<2
+pymatreader
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+torch>=2.2
+jupyter

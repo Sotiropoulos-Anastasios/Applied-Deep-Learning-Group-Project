@@ -1,0 +1,8 @@
+# Never commit EEG data or large caches
+*.set
+*.fdt
+psd_cache/
+eeg_dl_cache/**/arrays/
+__pycache__/
+.ipynb_checkpoints/
+.venv/

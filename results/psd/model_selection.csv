@@ -1,0 +1,7 @@
+name,mean_val_loss (selection criterion),mean_val_subject_acc,test_acc (not used for selection),test_bal_acc (not used for selection),description
+A_base,0.98156,0.5216000000000001,0.5,0.4857432394913654,"global-average encoder, absolute log-PSD, lr 1e-3, wd 1e-2"
+B_relative,0.89948,0.5686,0.5113636363636364,0.48682603142873004,"global-average encoder, relative log-PSD, lr 1e-3, wd 1e-2"
+C_lowlr,1.01816,0.5210000000000001,0.5113636363636364,0.5084679882281081,"global-average encoder, absolute, lr 3e-4, wd 5e-2"
+D_60s,0.97936,0.5224,0.45454545454545453,0.44576322949636293,"global-average encoder, absolute, 60 s blocks"
+H_pos_rel,0.9168800000000001,0.5439999999999999,0.5227272727272727,0.5072602587595091,"frequency-position encoder, relative, lr 1e-3, wd 1e-2"
+G_pos,0.8934599999999999,0.5774,0.5340909090909091,0.5180465322894109,"frequency-position encoder, absolute, lr 1e-3, wd 1e-2  <-- selected"
