@@ -1,0 +1,140 @@
+{
+  "dataset": "ahepa",
+  "task": "FTD_vs_CN",
+  "stage": "finetune",
+  "checkpoint": "weighting666/CBraMod",
+  "repo_commit": "b9e961003214326972c567eff390e75b0287e32a",
+  "overall_oof_metrics": {
+    "n_subjects": 52,
+    "accuracy": 0.5576923076923077,
+    "balanced_accuracy": 0.5314842578710645,
+    "macro_f1": 0.5175473981444131,
+    "macro_sensitivity": 0.5314842578710645,
+    "macro_specificity": 0.5314842578710645,
+    "confusion_matrix": [
+      [
+        7,
+        16
+      ],
+      [
+        7,
+        22
+      ]
+    ],
+    "auroc": 0.5367316341829086
+  },
+  "mean_fold_metrics": {
+    "accuracy": 0.5581818181818181,
+    "balanced_accuracy": 0.5283333333333333,
+    "macro_f1": 0.47967914438502673,
+    "auroc": 0.5573333333333333
+  },
+  "std_fold_metrics": {
+    "accuracy": 0.13206559852607186,
+    "balanced_accuracy": 0.14903392604072108,
+    "macro_f1": 0.1732627770976405,
+    "auroc": 0.22334228837767775
+  },
+  "folds": [
+    {
+      "n_subjects": 10,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.8,
+      "macro_f1": 0.7916666666666667,
+      "macro_sensitivity": 0.8,
+      "macro_specificity": 0.8,
+      "confusion_matrix": [
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "auroc": 0.92,
+      "fold": 0
+    },
+    {
+      "n_subjects": 11,
+      "accuracy": 0.5454545454545454,
+      "balanced_accuracy": 0.55,
+      "macro_f1": 0.5454545454545454,
+      "macro_sensitivity": 0.55,
+      "macro_specificity": 0.55,
+      "confusion_matrix": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "auroc": 0.6,
+      "fold": 1
+    },
+    {
+      "n_subjects": 11,
+      "accuracy": 0.5454545454545454,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.35294117647058826,
+      "macro_sensitivity": 0.5,
+      "macro_specificity": 0.5,
+      "confusion_matrix": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "auroc": 0.6,
+      "fold": 2
+    },
+    {
+      "n_subjects": 10,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.4166666666666667,
+      "macro_f1": 0.3333333333333333,
+      "macro_sensitivity": 0.4166666666666667,
+      "macro_specificity": 0.4166666666666667,
+      "confusion_matrix": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "auroc": 0.25,
+      "fold": 3
+    },
+    {
+      "n_subjects": 10,
+      "accuracy": 0.4,
+      "balanced_accuracy": 0.375,
+      "macro_f1": 0.375,
+      "macro_sensitivity": 0.375,
+      "macro_specificity": 0.375,
+      "confusion_matrix": [
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "auroc": 0.4166666666666667,
+      "fold": 4
+    }
+  ]
+}

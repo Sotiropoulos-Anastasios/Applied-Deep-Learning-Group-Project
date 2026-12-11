@@ -1,0 +1,138 @@
+{
+  "dataset": "ahepa",
+  "task": "FTD_vs_CN",
+  "model": "CEEDNet_1D_ResNet18_official",
+  "overall_oof_metrics": {
+    "n_subjects": 52,
+    "accuracy": 0.7884615384615384,
+    "balanced_accuracy": 0.7743628185907047,
+    "macro_f1": 0.778552071234998,
+    "macro_sensitivity": 0.7743628185907047,
+    "macro_specificity": 0.7743628185907047,
+    "confusion_matrix": [
+      [
+        15,
+        8
+      ],
+      [
+        3,
+        26
+      ]
+    ],
+    "auroc": 0.7946026986506747
+  },
+  "mean_fold_metrics": {
+    "accuracy": 0.7890909090909092,
+    "balanced_accuracy": 0.765,
+    "macro_f1": 0.7576190476190476,
+    "auroc": 0.7983333333333333
+  },
+  "std_fold_metrics": {
+    "accuracy": 0.1304030623784808,
+    "balanced_accuracy": 0.15114378731672842,
+    "macro_f1": 0.1562630493417083,
+    "auroc": 0.18015425489162212
+  },
+  "folds": [
+    {
+      "n_subjects": 10,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "macro_sensitivity": 1.0,
+      "macro_specificity": 1.0,
+      "confusion_matrix": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "auroc": 1.0,
+      "fold": 0
+    },
+    {
+      "n_subjects": 11,
+      "accuracy": 0.8181818181818182,
+      "balanced_accuracy": 0.8333333333333333,
+      "macro_f1": 0.8166666666666667,
+      "macro_sensitivity": 0.8333333333333333,
+      "macro_specificity": 0.8333333333333333,
+      "confusion_matrix": [
+        [
+          5,
+          0
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "auroc": 0.9666666666666668,
+      "fold": 1
+    },
+    {
+      "n_subjects": 11,
+      "accuracy": 0.7272727272727273,
+      "balanced_accuracy": 0.7,
+      "macro_f1": 0.6857142857142857,
+      "macro_sensitivity": 0.7,
+      "macro_specificity": 0.7,
+      "confusion_matrix": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "auroc": 0.7333333333333334,
+      "fold": 2
+    },
+    {
+      "n_subjects": 10,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.75,
+      "macro_f1": 0.7619047619047619,
+      "macro_sensitivity": 0.75,
+      "macro_specificity": 0.75,
+      "confusion_matrix": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "auroc": 0.7916666666666666,
+      "fold": 3
+    },
+    {
+      "n_subjects": 10,
+      "accuracy": 0.6,
+      "balanced_accuracy": 0.5416666666666667,
+      "macro_f1": 0.5238095238095238,
+      "macro_sensitivity": 0.5416666666666667,
+      "macro_specificity": 0.5416666666666667,
+      "confusion_matrix": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "auroc": 0.5,
+      "fold": 4
+    }
+  ]
+}

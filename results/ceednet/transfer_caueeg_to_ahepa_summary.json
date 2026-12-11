@@ -1,0 +1,123 @@
+{
+  "overall_oof_metrics": {
+    "n_subjects": 65,
+    "accuracy": 0.8769230769230769,
+    "balanced_accuracy": 0.8855363984674329,
+    "macro_f1": 0.8768939393939394,
+    "macro_sensitivity": 0.8855363984674329,
+    "macro_specificity": 0.8855363984674329,
+    "confusion_matrix": [
+      [
+        29,
+        7
+      ],
+      [
+        1,
+        28
+      ]
+    ],
+    "auroc": 0.9300766283524904
+  },
+  "folds": [
+    {
+      "n_subjects": 13,
+      "accuracy": 0.7692307692307693,
+      "balanced_accuracy": 0.8125,
+      "macro_f1": 0.7692307692307693,
+      "macro_sensitivity": 0.8125,
+      "macro_specificity": 0.8125,
+      "confusion_matrix": [
+        [
+          5,
+          3
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "auroc": 0.775,
+      "fold": 0
+    },
+    {
+      "n_subjects": 13,
+      "accuracy": 0.8461538461538461,
+      "balanced_accuracy": 0.8571428571428572,
+      "macro_f1": 0.8452380952380952,
+      "macro_sensitivity": 0.8571428571428572,
+      "macro_specificity": 0.8571428571428572,
+      "confusion_matrix": [
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "auroc": 0.9523809523809523,
+      "fold": 1
+    },
+    {
+      "n_subjects": 13,
+      "accuracy": 0.9230769230769231,
+      "balanced_accuracy": 0.9166666666666667,
+      "macro_f1": 0.9212121212121211,
+      "macro_sensitivity": 0.9166666666666667,
+      "macro_specificity": 0.9166666666666667,
+      "confusion_matrix": [
+        [
+          7,
+          0
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "auroc": 1.0,
+      "fold": 2
+    },
+    {
+      "n_subjects": 13,
+      "accuracy": 0.8461538461538461,
+      "balanced_accuracy": 0.8571428571428572,
+      "macro_f1": 0.8452380952380952,
+      "macro_sensitivity": 0.8571428571428572,
+      "macro_specificity": 0.8571428571428572,
+      "confusion_matrix": [
+        [
+          5,
+          2
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "auroc": 0.880952380952381,
+      "fold": 3
+    },
+    {
+      "n_subjects": 13,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "macro_sensitivity": 1.0,
+      "macro_specificity": 1.0,
+      "confusion_matrix": [
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "auroc": 1.0,
+      "fold": 4
+    }
+  ]
+}

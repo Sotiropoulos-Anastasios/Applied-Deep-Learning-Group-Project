@@ -1,0 +1,7 @@
+model,task,oof_accuracy,oof_balanced_accuracy,oof_macro_f1,oof_auroc,fold_bal_acc_mean_std,fold_macro_f1_mean_std
+CBraMod (probe),3class,0.5114,0.5234,0.4985,0.6982,0.525 ± 0.092,0.484 ± 0.113
+CBraMod (finetune),3class,0.5455,0.5071,0.4778,0.6544,0.504 ± 0.064,0.471 ± 0.062
+CBraMod (probe),AD_vs_CN,0.7231,0.7332,0.723,0.7845,0.733 ± 0.148,0.705 ± 0.169
+CBraMod (finetune),AD_vs_CN,0.7538,0.761,0.7538,0.8314,0.755 ± 0.140,0.745 ± 0.142
+CBraMod (probe),FTD_vs_CN,0.7692,0.7571,0.7604,0.7601,0.748 ± 0.168,0.745 ± 0.172
+CBraMod (finetune),FTD_vs_CN,0.5577,0.5315,0.5175,0.5367,0.528 ± 0.149,0.480 ± 0.173

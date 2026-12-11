@@ -1,0 +1,19 @@
+{
+  "n_subjects": 65,
+  "accuracy": 0.8307692307692308,
+  "balanced_accuracy": 0.8338122605363985,
+  "macro_f1": 0.8301259206462342,
+  "macro_sensitivity": 0.8338122605363985,
+  "macro_specificity": 0.8338122605363985,
+  "confusion_matrix": [
+    [
+      29,
+      7
+    ],
+    [
+      4,
+      25
+    ]
+  ],
+  "auroc": 0.9042145593869733
+}

@@ -1,0 +1,182 @@
+{
+  "dataset": "ahepa",
+  "task": "3class",
+  "stage": "probe",
+  "checkpoint": "weighting666/CBraMod",
+  "repo_commit": "b9e961003214326972c567eff390e75b0287e32a",
+  "overall_oof_metrics": {
+    "n_subjects": 88,
+    "accuracy": 0.5113636363636364,
+    "balanced_accuracy": 0.5234049641845744,
+    "macro_f1": 0.4985418072051077,
+    "macro_sensitivity": 0.5234049641845744,
+    "macro_specificity": 0.7626466753585398,
+    "confusion_matrix": [
+      [
+        12,
+        12,
+        12
+      ],
+      [
+        4,
+        11,
+        8
+      ],
+      [
+        1,
+        6,
+        22
+      ]
+    ],
+    "auroc": 0.6981919713039323
+  },
+  "mean_fold_metrics": {
+    "accuracy": 0.5091503267973857,
+    "balanced_accuracy": 0.525079365079365,
+    "macro_f1": 0.4842533684638949,
+    "auroc": 0.7296539571539571
+  },
+  "std_fold_metrics": {
+    "accuracy": 0.09010130475968993,
+    "balanced_accuracy": 0.0918506022395674,
+    "macro_f1": 0.1126653377920773,
+    "auroc": 0.06491809874952942
+  },
+  "folds": [
+    {
+      "n_subjects": 18,
+      "accuracy": 0.6111111111111112,
+      "balanced_accuracy": 0.6333333333333333,
+      "macro_f1": 0.595034595034595,
+      "macro_sensitivity": 0.6333333333333333,
+      "macro_specificity": 0.805128205128205,
+      "confusion_matrix": [
+        [
+          4,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ],
+      "auroc": 0.7919871794871796,
+      "fold": 0
+    },
+    {
+      "n_subjects": 18,
+      "accuracy": 0.5555555555555556,
+      "balanced_accuracy": 0.5730158730158731,
+      "macro_f1": 0.5370370370370371,
+      "macro_sensitivity": 0.5730158730158731,
+      "macro_specificity": 0.7863247863247863,
+      "confusion_matrix": [
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "auroc": 0.6826340326340327,
+      "fold": 1
+    },
+    {
+      "n_subjects": 18,
+      "accuracy": 0.5555555555555556,
+      "balanced_accuracy": 0.5539682539682539,
+      "macro_f1": 0.5370370370370371,
+      "macro_sensitivity": 0.5539682539682539,
+      "macro_specificity": 0.7770007770007771,
+      "confusion_matrix": [
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "auroc": 0.8098512598512598,
+      "fold": 2
+    },
+    {
+      "n_subjects": 17,
+      "accuracy": 0.35294117647058826,
+      "balanced_accuracy": 0.36111111111111116,
+      "macro_f1": 0.2706766917293233,
+      "macro_sensitivity": 0.36111111111111116,
+      "macro_specificity": 0.6729603729603729,
+      "confusion_matrix": [
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          5
+        ]
+      ],
+      "auroc": 0.7265234765234764,
+      "fold": 3
+    },
+    {
+      "n_subjects": 17,
+      "accuracy": 0.47058823529411764,
+      "balanced_accuracy": 0.503968253968254,
+      "macro_f1": 0.48148148148148145,
+      "macro_sensitivity": 0.503968253968254,
+      "macro_specificity": 0.7645687645687645,
+      "confusion_matrix": [
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          2
+        ]
+      ],
+      "auroc": 0.6372738372738372,
+      "fold": 4
+    }
+  ]
+}

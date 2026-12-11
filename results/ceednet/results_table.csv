@@ -1,0 +1,4 @@
+model,task,oof_accuracy,oof_balanced_accuracy,oof_macro_f1,oof_auroc,fold_bal_acc_mean_std,fold_macro_f1_mean_std
+CEEDNet (1D-ResNet-18),3class,0.625,0.5883,0.5563,0.7512,0.582 ± 0.040,0.544 ± 0.051
+CEEDNet (1D-ResNet-18),AD_vs_CN,0.8,0.8127,0.7998,0.909,0.815 ± 0.111,0.799 ± 0.116
+CEEDNet (1D-ResNet-18),FTD_vs_CN,0.7885,0.7744,0.7786,0.7946,0.765 ± 0.151,0.758 ± 0.156

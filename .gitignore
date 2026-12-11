@@ -1,6 +1,7 @@
 # Never commit EEG data or large caches
 *.set
 *.fdt
+*.pt
 psd_cache/
 eeg_dl_cache/**/arrays/
 __pycache__/
