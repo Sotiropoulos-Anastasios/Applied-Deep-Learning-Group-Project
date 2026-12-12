@@ -1,0 +1,400 @@
+{
+ "logreg_within_caueeg": {
+  "mean": {
+   "accuracy": 0.8253094910591472,
+   "balanced_accuracy": 0.8155009615687758,
+   "auc": 0.9030707147135786,
+   "sensitivity": 0.7663230240549829,
+   "specificity": 0.8646788990825688
+  },
+  "std": {
+   "accuracy": 0.0,
+   "balanced_accuracy": 0.0,
+   "auc": 0.0,
+   "sensitivity": 0.0,
+   "specificity": 0.0
+  },
+  "seed_ensemble": {
+   "n": 727.0,
+   "accuracy": 0.8253094910591472,
+   "balanced_accuracy": 0.8155009615687758,
+   "auc": 0.9030707147135786,
+   "sensitivity": 0.7663230240549829,
+   "specificity": 0.8646788990825688,
+   "confusion": [
+    [
+     377,
+     59
+    ],
+    [
+     68,
+     223
+    ]
+   ]
+  },
+  "n_seeds": 1
+ },
+ "logreg_ahepa_to_caueeg_source": {
+  "mean": {
+   "accuracy": 0.7152682255845942,
+   "balanced_accuracy": 0.7191864497619723,
+   "auc": 0.7934282291371102,
+   "sensitivity": 0.738831615120275,
+   "specificity": 0.6995412844036697
+  },
+  "std": {
+   "accuracy": 0.0,
+   "balanced_accuracy": 0.0,
+   "auc": 0.0,
+   "sensitivity": 0.0,
+   "specificity": 0.0
+  },
+  "seed_ensemble": {
+   "n": 727.0,
+   "accuracy": 0.7152682255845942,
+   "balanced_accuracy": 0.7191864497619723,
+   "auc": 0.7934282291371102,
+   "sensitivity": 0.738831615120275,
+   "specificity": 0.6995412844036697,
+   "confusion": [
+    [
+     305,
+     131
+    ],
+    [
+     76,
+     215
+    ]
+   ]
+  },
+  "n_seeds": 1
+ },
+ "logreg_caueeg_to_ahepa_source": {
+  "mean": {
+   "accuracy": 0.8307692307692308,
+   "balanced_accuracy": 0.8438697318007663,
+   "auc": 0.9128352490421455,
+   "sensitivity": 0.7222222222222222,
+   "specificity": 0.9655172413793104
+  },
+  "std": {
+   "accuracy": 0.0,
+   "balanced_accuracy": 0.0,
+   "auc": 0.0,
+   "sensitivity": 0.0,
+   "specificity": 0.0
+  },
+  "seed_ensemble": {
+   "n": 65.0,
+   "accuracy": 0.8307692307692308,
+   "balanced_accuracy": 0.8438697318007663,
+   "auc": 0.9128352490421455,
+   "sensitivity": 0.7222222222222222,
+   "specificity": 0.9655172413793104,
+   "confusion": [
+    [
+     28,
+     1
+    ],
+    [
+     10,
+     26
+    ]
+   ]
+  },
+  "n_seeds": 1
+ },
+ "logreg_ahepa_to_caueeg_per_dataset": {
+  "mean": {
+   "accuracy": 0.6740027510316369,
+   "balanced_accuracy": 0.6853542041047953,
+   "auc": 0.780549512910243,
+   "sensitivity": 0.7422680412371134,
+   "specificity": 0.6284403669724771
+  },
+  "std": {
+   "accuracy": 0.0,
+   "balanced_accuracy": 0.0,
+   "auc": 0.0,
+   "sensitivity": 0.0,
+   "specificity": 0.0
+  },
+  "seed_ensemble": {
+   "n": 727.0,
+   "accuracy": 0.6740027510316369,
+   "balanced_accuracy": 0.6853542041047953,
+   "auc": 0.780549512910243,
+   "sensitivity": 0.7422680412371134,
+   "specificity": 0.6284403669724771,
+   "confusion": [
+    [
+     274,
+     162
+    ],
+    [
+     75,
+     216
+    ]
+   ]
+  },
+  "n_seeds": 1
+ },
+ "logreg_caueeg_to_ahepa_per_dataset": {
+  "mean": {
+   "accuracy": 0.8461538461538461,
+   "balanced_accuracy": 0.8544061302681992,
+   "auc": 0.9137931034482758,
+   "sensitivity": 0.7777777777777778,
+   "specificity": 0.9310344827586207
+  },
+  "std": {
+   "accuracy": 0.0,
+   "balanced_accuracy": 0.0,
+   "auc": 0.0,
+   "sensitivity": 0.0,
+   "specificity": 0.0
+  },
+  "seed_ensemble": {
+   "n": 65.0,
+   "accuracy": 0.8461538461538461,
+   "balanced_accuracy": 0.8544061302681992,
+   "auc": 0.9137931034482758,
+   "sensitivity": 0.7777777777777778,
+   "specificity": 0.9310344827586207,
+   "confusion": [
+    [
+     27,
+     2
+    ],
+    [
+     8,
+     28
+    ]
+   ]
+  },
+  "n_seeds": 1
+ },
+ "attn1d_within_caueeg": {
+  "mean": {
+   "accuracy": 0.7927556166895919,
+   "balanced_accuracy": 0.7877888647183076,
+   "auc": 0.8754479439242515,
+   "sensitivity": 0.7628865979381443,
+   "specificity": 0.8126911314984709
+  },
+  "std": {
+   "accuracy": 0.005652832648298027,
+   "balanced_accuracy": 0.0016492594631212214,
+   "auc": 0.0012437852068936126,
+   "sensitivity": 0.02296670980041631,
+   "specificity": 0.024440928689825392
+  },
+  "seed_ensemble": {
+   "n": 727.0,
+   "accuracy": 0.7991746905089409,
+   "balanced_accuracy": 0.7937119707430877,
+   "auc": 0.8798511932910873,
+   "sensitivity": 0.7663230240549829,
+   "specificity": 0.8211009174311926,
+   "confusion": [
+    [
+     358,
+     78
+    ],
+    [
+     68,
+     223
+    ]
+   ]
+  },
+  "n_seeds": 3
+ },
+ "attn1d_ahepa_to_caueeg_source": {
+  "mean": {
+   "accuracy": 0.6790463090325538,
+   "balanced_accuracy": 0.6899400464495518,
+   "auc": 0.7782559349285917,
+   "sensitivity": 0.7445589919816724,
+   "specificity": 0.6353211009174312
+  },
+  "std": {
+   "accuracy": 0.0034311392817734333,
+   "balanced_accuracy": 0.0026069771969250803,
+   "auc": 0.005630333978486772,
+   "sensitivity": 0.005840801275593089,
+   "specificity": 0.008162903862409253
+  },
+  "seed_ensemble": {
+   "n": 727.0,
+   "accuracy": 0.6795048143053645,
+   "balanced_accuracy": 0.6927984804060657,
+   "auc": 0.7801081370787226,
+   "sensitivity": 0.7594501718213058,
+   "specificity": 0.6261467889908257,
+   "confusion": [
+    [
+     273,
+     163
+    ],
+    [
+     70,
+     221
+    ]
+   ]
+  },
+  "n_seeds": 3
+ },
+ "attn1d_caueeg_to_ahepa_source": {
+  "mean": {
+   "accuracy": 0.8153846153846155,
+   "balanced_accuracy": 0.8154533844189018,
+   "auc": 0.900383141762452,
+   "sensitivity": 0.8148148148148149,
+   "specificity": 0.8160919540229884
+  },
+  "std": {
+   "accuracy": 1.1102230246251565e-16,
+   "balanced_accuracy": 0.004181290183176515,
+   "auc": 0.0061082779277487195,
+   "sensitivity": 0.03464497580346244,
+   "specificity": 0.043007556169815414
+  },
+  "seed_ensemble": {
+   "n": 65.0,
+   "accuracy": 0.8153846153846154,
+   "balanced_accuracy": 0.8132183908045978,
+   "auc": 0.9051724137931034,
+   "sensitivity": 0.8333333333333334,
+   "specificity": 0.7931034482758621,
+   "confusion": [
+    [
+     23,
+     6
+    ],
+    [
+     6,
+     30
+    ]
+   ]
+  },
+  "n_seeds": 3
+ },
+ "attn1d_ahepa_to_caueeg_per_dataset": {
+  "mean": {
+   "accuracy": 0.718019257221458,
+   "balanced_accuracy": 0.7203371796084367,
+   "auc": 0.7935858633626532,
+   "sensitivity": 0.731958762886598,
+   "specificity": 0.7087155963302753
+  },
+  "std": {
+   "accuracy": 0.008984831702093235,
+   "balanced_accuracy": 0.008462598818161565,
+   "auc": 0.003458883104615962,
+   "sensitivity": 0.007423528864155649,
+   "specificity": 0.011694998884387096
+  },
+  "seed_ensemble": {
+   "n": 727.0,
+   "accuracy": 0.7221458046767538,
+   "balanced_accuracy": 0.7249203947161007,
+   "auc": 0.7956351082947131,
+   "sensitivity": 0.738831615120275,
+   "specificity": 0.7110091743119266,
+   "confusion": [
+    [
+     310,
+     126
+    ],
+    [
+     76,
+     215
+    ]
+   ]
+  },
+  "n_seeds": 3
+ },
+ "attn1d_caueeg_to_ahepa_per_dataset": {
+  "mean": {
+   "accuracy": 0.8051282051282053,
+   "balanced_accuracy": 0.8106641123882504,
+   "auc": 0.9032567049808429,
+   "sensitivity": 0.7592592592592592,
+   "specificity": 0.8620689655172414
+  },
+  "std": {
+   "accuracy": 0.007252377242938923,
+   "balanced_accuracy": 0.009817683181048392,
+   "auc": 0.006818057632203887,
+   "sensitivity": 0.03464497580346244,
+   "specificity": 0.04876598490941706
+  },
+  "seed_ensemble": {
+   "n": 65.0,
+   "accuracy": 0.8153846153846154,
+   "balanced_accuracy": 0.8232758620689655,
+   "auc": 0.8994252873563218,
+   "sensitivity": 0.75,
+   "specificity": 0.896551724137931,
+   "confusion": [
+    [
+     26,
+     3
+    ],
+    [
+     9,
+     27
+    ]
+   ]
+  },
+  "n_seeds": 3
+ },
+ "age_reference": {
+  "ahepa_mean_age": {
+   "AD": 66.38888888888889,
+   "Control": 67.89655172413794
+  },
+  "caueeg_mean_age": {
+   "Dementia": 76.81443298969072,
+   "Normal": 65.30963302752293
+  },
+  "age_only_auc_within_ahepa": 0.4363026819923371,
+  "age_only_auc_within_caueeg": 0.8232999148775182,
+  "age_only_ahepa_to_caueeg": {
+   "n": 727,
+   "accuracy": 0.2407152682255846,
+   "balanced_accuracy": 0.2486876950723541,
+   "auc": 0.1767000851224818,
+   "sensitivity": 0.28865979381443296,
+   "specificity": 0.20871559633027523,
+   "confusion": [
+    [
+     91,
+     345
+    ],
+    [
+     207,
+     84
+    ]
+   ]
+  },
+  "age_only_caueeg_to_ahepa": {
+   "n": 65,
+   "accuracy": 0.47692307692307695,
+   "balanced_accuracy": 0.5043103448275862,
+   "auc": 0.4363026819923371,
+   "sensitivity": 0.25,
+   "specificity": 0.7586206896551724,
+   "confusion": [
+    [
+     22,
+     7
+    ],
+    [
+     27,
+     9
+    ]
+   ]
+  }
+ }
+}

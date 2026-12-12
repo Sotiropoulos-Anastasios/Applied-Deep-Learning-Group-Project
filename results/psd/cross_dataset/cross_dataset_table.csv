@@ -1,0 +1,11 @@
+window_seconds,model,experiment,n_test_subjects,accuracy,balanced_accuracy,auc,sensitivity,specificity,auc_std
+120,logreg,within_caueeg,727,0.825,0.816,0.903,0.766,0.865,0.0
+120,logreg,ahepa_to_caueeg_source,727,0.715,0.719,0.793,0.739,0.7,0.0
+120,logreg,caueeg_to_ahepa_source,65,0.831,0.844,0.913,0.722,0.966,0.0
+120,logreg,ahepa_to_caueeg_per_dataset,727,0.674,0.685,0.781,0.742,0.628,0.0
+120,logreg,caueeg_to_ahepa_per_dataset,65,0.846,0.854,0.914,0.778,0.931,0.0
+120,attn1d,within_caueeg,727,0.793,0.788,0.875,0.763,0.813,0.001
+120,attn1d,ahepa_to_caueeg_source,727,0.679,0.69,0.778,0.745,0.635,0.006
+120,attn1d,caueeg_to_ahepa_source,65,0.815,0.815,0.9,0.815,0.816,0.006
+120,attn1d,ahepa_to_caueeg_per_dataset,727,0.718,0.72,0.794,0.732,0.709,0.003
+120,attn1d,caueeg_to_ahepa_per_dataset,65,0.805,0.811,0.903,0.759,0.862,0.007

@@ -45,12 +45,15 @@ def read_participants(tsv_path):
     return df[["id", "participant_id", "group", "label", "Age", "Gender", "MMSE"]]
 
 
-def welch_log_psd(block, fs=FS):
+def welch_log_psd(block, fs=FS, welch_seconds=WELCH_SECONDS):
     """channel x time block -> channel x frequency log10 PSD (uV^2/Hz), plus frequencies.
 
-    Identical to welch_log_psd() in 04_Welch_PSD_CNN.ipynb.
+    With the default 8 s Welch window this is identical to welch_log_psd() in
+    04_Welch_PSD_CNN.ipynb. Shorter blocks (16 s, 8 s) need shorter Welch windows
+    (4 s, 2 s) so that several windows are still averaged inside each block;
+    the frequency resolution is then 1 / welch_seconds (0.25 Hz, 0.5 Hz).
     """
-    nperseg = int(round(WELCH_SECONDS * fs))
+    nperseg = int(round(welch_seconds * fs))
     hann = signal.get_window("hann", nperseg, fftbins=True)        # periodic Hann
     freq, pxx = signal.welch(block, fs=fs, window=hann, nperseg=nperseg,
                              noverlap=int(nperseg * WELCH_OVERLAP), nfft=nperseg,
@@ -72,8 +75,14 @@ def load_recording(data_root, subject_id):
     return x, names
 
 
-def build_features(data_root, participants_tsv, out_path, window_seconds=120, stride_seconds=None):
+# Welch window used for each block length: 7 half-overlapping windows for short blocks
+WELCH_FOR_WINDOW = {120: 8, 60: 8, 16: 4, 8: 2}
+
+
+def build_features(data_root, participants_tsv, out_path, window_seconds=120, stride_seconds=None,
+                   welch_seconds=None):
     """Compute the log-PSD of every full block of every recording and save one .npz."""
+    welch_seconds = welch_seconds or WELCH_FOR_WINDOW.get(window_seconds, WELCH_SECONDS)
     stride_seconds = stride_seconds or window_seconds
     width, stride = int(window_seconds * FS), int(stride_seconds * FS)
     people = read_participants(participants_tsv)
@@ -86,7 +95,7 @@ def build_features(data_root, participants_tsv, out_path, window_seconds=120, st
             raise ValueError(f"sub-{row.id:03d}: channel order differs")
         n_blocks = 0
         for start in range(0, x.shape[1] - width + 1, stride):
-            psd, freqs = welch_log_psd(x[:, start:start + width])
+            psd, freqs = welch_log_psd(x[:, start:start + width], welch_seconds=welch_seconds)
             X.append(psd); ids.append(row.id); labels.append(row.label); starts.append(start)
             n_blocks += 1
         if n_blocks == 0:
@@ -94,6 +103,7 @@ def build_features(data_root, participants_tsv, out_path, window_seconds=120, st
     X = np.stack(X)
     np.savez_compressed(out_path, X=X, id=np.array(ids), label=np.array(labels),
                         start=np.array(starts), freqs=freqs, channels=np.array(channels),
-                        window_seconds=window_seconds, stride_seconds=stride_seconds)
+                        window_seconds=window_seconds, stride_seconds=stride_seconds,
+                        welch_seconds=welch_seconds)
     print(f"Saved {X.shape[0]} blocks of shape {X.shape[1:]} from {len(set(ids))} subjects -> {out_path}")
     return out_path

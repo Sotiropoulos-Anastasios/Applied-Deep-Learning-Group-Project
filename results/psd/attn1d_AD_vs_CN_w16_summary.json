@@ -1,0 +1,194 @@
+{
+ "model": "attn1d",
+ "task": "AD_vs_CN",
+ "classes": [
+  "AD",
+  "Control"
+ ],
+ "n_subjects": 65,
+ "n_parameters": 21603,
+ "cfg": {
+  "lr": 0.0003,
+  "weight_decay": 0.05,
+  "batch_size": 32,
+  "max_epochs": 150,
+  "patience": 20,
+  "noise_std": 0.1,
+  "smooth": 5,
+  "min_epochs": 5,
+  "relative": false,
+  "label_smoothing": 0.1,
+  "fixed_epochs": 2
+ },
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "mean_over_seeds": {
+  "accuracy": 0.7538461538461538,
+  "balanced_accuracy": 0.7554278416347381,
+  "macro_f1": 0.7527339374809082
+ },
+ "std_over_seeds": {
+  "accuracy": 0.012561485860426555,
+  "balanced_accuracy": 0.01273342056360749,
+  "macro_f1": 0.012611706955559113
+ },
+ "seed_ensemble": {
+  "accuracy": 0.7538461538461538,
+  "balanced_accuracy": 0.7543103448275862,
+  "macro_f1": 0.7523809523809524,
+  "confusion": [
+   [
+    27,
+    9
+   ],
+   [
+    7,
+    22
+   ]
+  ]
+ },
+ "mean_val_loss": null,
+ "per_seed": {
+  "0": {
+   "accuracy": 0.7692307692307693,
+   "balanced_accuracy": 0.771551724137931,
+   "macro_f1": 0.7683535281539557,
+   "confusion": [
+    [
+     27,
+     9
+    ],
+    [
+     6,
+     23
+    ]
+   ]
+  },
+  "1": {
+   "accuracy": 0.7384615384615385,
+   "balanced_accuracy": 0.7404214559386972,
+   "macro_f1": 0.7374673319078167,
+   "confusion": [
+    [
+     26,
+     10
+    ],
+    [
+     7,
+     22
+    ]
+   ]
+  },
+  "2": {
+   "accuracy": 0.7538461538461538,
+   "balanced_accuracy": 0.7543103448275862,
+   "macro_f1": 0.7523809523809524,
+   "confusion": [
+    [
+     27,
+     9
+    ],
+    [
+     7,
+     22
+    ]
+   ]
+  }
+ },
+ "folds": [
+  {
+   "seed": 0,
+   "fold": 0,
+   "seconds": 16.2,
+   "epochs": 2
+  },
+  {
+   "seed": 0,
+   "fold": 1,
+   "seconds": 14.2,
+   "epochs": 2
+  },
+  {
+   "seed": 0,
+   "fold": 2,
+   "seconds": 16.3,
+   "epochs": 2
+  },
+  {
+   "seed": 0,
+   "fold": 3,
+   "seconds": 12.2,
+   "epochs": 2
+  },
+  {
+   "seed": 0,
+   "fold": 4,
+   "seconds": 14.6,
+   "epochs": 2
+  },
+  {
+   "seed": 1,
+   "fold": 0,
+   "seconds": 13.7,
+   "epochs": 2
+  },
+  {
+   "seed": 1,
+   "fold": 1,
+   "seconds": 14.5,
+   "epochs": 2
+  },
+  {
+   "seed": 1,
+   "fold": 2,
+   "seconds": 15.1,
+   "epochs": 2
+  },
+  {
+   "seed": 1,
+   "fold": 3,
+   "seconds": 14.4,
+   "epochs": 2
+  },
+  {
+   "seed": 1,
+   "fold": 4,
+   "seconds": 13.5,
+   "epochs": 2
+  },
+  {
+   "seed": 2,
+   "fold": 0,
+   "seconds": 13.5,
+   "epochs": 2
+  },
+  {
+   "seed": 2,
+   "fold": 1,
+   "seconds": 13.5,
+   "epochs": 2
+  },
+  {
+   "seed": 2,
+   "fold": 2,
+   "seconds": 14.4,
+   "epochs": 2
+  },
+  {
+   "seed": 2,
+   "fold": 3,
+   "seconds": 13.1,
+   "epochs": 2
+  },
+  {
+   "seed": 2,
+   "fold": 4,
+   "seconds": 15.8,
+   "epochs": 2
+  }
+ ],
+ "window_seconds": 16
+}
