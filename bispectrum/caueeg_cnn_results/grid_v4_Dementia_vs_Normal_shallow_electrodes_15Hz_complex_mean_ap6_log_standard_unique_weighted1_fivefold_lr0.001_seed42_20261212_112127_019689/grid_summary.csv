@@ -1,0 +1,9 @@
+candidate_id,mean,std,selected_outer_folds,LR,ADAPTIVE_POOL_SIZE,MLP_HIDDEN,MAX_HZ,INPUT_DOMAIN,MODEL,SCALING,DROPOUT,KERNEL_SIZE,WEIGHT_DECAY,BATCH_SIZE,REPRESENTATION,CHANNEL_MODE
+0,0.4900084614753723,0.048311565578818064,2,0.001,4,0,15.0,unique,shallow,log_standard,0.25,3,0.001,4,complex_mean,electrodes
+1,0.4938849091529846,0.03991393399215445,1,0.001,4,8,15.0,unique,shallow,log_standard,0.25,3,0.001,4,complex_mean,electrodes
+2,0.5345341980457305,0.035732460195209474,0,0.001,4,0,22.5,unique,shallow,log_standard,0.25,3,0.001,4,complex_mean,electrodes
+3,0.5147197484970093,0.037418500956903196,1,0.001,4,8,22.5,unique,shallow,log_standard,0.25,3,0.001,4,complex_mean,electrodes
+4,0.4922252714633942,0.025667884679214204,0,0.001,6,0,15.0,unique,shallow,log_standard,0.25,3,0.001,4,complex_mean,electrodes
+5,0.509195226430893,0.0550740277363152,0,0.001,6,8,15.0,unique,shallow,log_standard,0.25,3,0.001,4,complex_mean,electrodes
+6,0.4961159586906433,0.05170295185197299,1,0.001,6,0,22.5,unique,shallow,log_standard,0.25,3,0.001,4,complex_mean,electrodes
+7,0.5095444917678833,0.03850785600524962,0,0.001,6,8,22.5,unique,shallow,log_standard,0.25,3,0.001,4,complex_mean,electrodes

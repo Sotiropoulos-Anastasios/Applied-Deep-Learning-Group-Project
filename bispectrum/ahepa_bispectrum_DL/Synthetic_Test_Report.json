@@ -1,0 +1,58 @@
+[
+  {
+    "notebook": "EpochCNN_MajorityVoting_1.ipynb",
+    "status": "PASS",
+    "patients": 12,
+    "outer_folds": 3,
+    "parameters": 4657
+  },
+  {
+    "notebook": "EpochCNN_SoftVoting_2.ipynb",
+    "status": "PASS",
+    "patients": 12,
+    "outer_folds": 3,
+    "parameters": 4657
+  },
+  {
+    "notebook": "MeanMIL_3.ipynb",
+    "status": "PASS",
+    "patients": 12,
+    "outer_folds": 3,
+    "parameters": 4657
+  },
+  {
+    "notebook": "StatisticalMIL_4.ipynb",
+    "status": "PASS",
+    "patients": 12,
+    "outer_folds": 3,
+    "parameters": 4689
+  },
+  {
+    "notebook": "GatedAttentionMIL_5.ipynb",
+    "status": "PASS",
+    "patients": 12,
+    "outer_folds": 3,
+    "parameters": 5729
+  },
+  {
+    "notebook": "ElectrodeGraphCNN_MIL_6.ipynb",
+    "status": "PASS",
+    "patients": 12,
+    "outer_folds": 3,
+    "parameters": 6705
+  },
+  {
+    "notebook": "ElectrodeTransformer_MIL_7.ipynb",
+    "status": "PASS",
+    "patients": 12,
+    "outer_folds": 3,
+    "parameters": 13137
+  },
+  {
+    "notebook": "GlobalCNN_MIL_Fusion_8.ipynb",
+    "status": "PASS",
+    "patients": 12,
+    "outer_folds": 3,
+    "parameters": 10385
+  }
+]

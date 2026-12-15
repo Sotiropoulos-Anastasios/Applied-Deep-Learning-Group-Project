@@ -1,0 +1,42 @@
+{
+  "ResidualCNN_GatedAttentionMIL_Matched_5.ipynb": {
+    "status": "passed",
+    "synthetic_patients": 12,
+    "synthetic_fits": 18,
+    "exact_reference_schedule_fits": 25,
+    "full_resolution_forward_backward": 4,
+    "seconds": 5.93
+  },
+  "ResidualCNN_GlobalLocalFusionMIL_Matched_8.ipynb": {
+    "status": "passed",
+    "synthetic_patients": 12,
+    "synthetic_fits": 18,
+    "exact_reference_schedule_fits": 25,
+    "full_resolution_forward_backward": 4,
+    "seconds": 2.93
+  },
+  "ResidualCNN_MajorityVoting_Matched_1.ipynb": {
+    "status": "passed",
+    "synthetic_patients": 12,
+    "synthetic_fits": 18,
+    "exact_reference_schedule_fits": 25,
+    "full_resolution_forward_backward": 4,
+    "seconds": 2.24
+  },
+  "ResidualCNN_MeanMIL_Matched_3.ipynb": {
+    "status": "passed",
+    "synthetic_patients": 12,
+    "synthetic_fits": 18,
+    "exact_reference_schedule_fits": 25,
+    "full_resolution_forward_backward": 4,
+    "seconds": 2.33
+  },
+  "ResidualCNN_StatisticalMIL_Matched_4.ipynb": {
+    "status": "passed",
+    "synthetic_patients": 12,
+    "synthetic_fits": 18,
+    "exact_reference_schedule_fits": 25,
+    "full_resolution_forward_backward": 4,
+    "seconds": 2.8
+  }
+}

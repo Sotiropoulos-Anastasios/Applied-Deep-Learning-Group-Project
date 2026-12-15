@@ -1,0 +1,15 @@
+# AHEPA — E5-matched residual CNN ablations
+
+Run any notebook independently, from top to bottom, in your existing PyTorch/Jupyter environment. Set `PROJECT_ROOT` and `SPLIT_DIR` to your local directories. `RUN_FOLDER` is pinned to `epoch_bispectrum_2026-12-10_22-29-58_ahepa_old`, the source recorded in the supplied completed E5 notebook. Use the original `ahepa_subject_5fold.csv` (not CAUEEG). Leave `SMOKE_TEST=False` for real AHEPA.
+
+The five methods share the exact logged outer and inner patient IDs from `ResidualCNN_GatedAttentionMIL_5(6).ipynb`. The logged validation IDs agree across all four original candidates; the seeded StratifiedKFold reproduces all 25 ordered train/validation ID lists. The notebook embeds these IDs and audits the actual cohort and diagnosis labels before training. The separate CSV is a human-readable audit, not a runtime dependency.
+
+Default `MATCH_E5_CONFIGS=True` and `EXACT_E5_SPLITS=True`: 25 fits per method, one E5-selected candidate per outer fold; five inner checkpoints per candidate and equal-weight ensemble. Original E5 winners: fold 0 C003 (kernel 5, WD .001); fold 1 C001 (3, .001); fold 2 C002 (3, .01); fold 3 C004 (5, .01); fold 4 C003 (5, .001). Each method independently selects checkpoint epoch by minimum validation BCE. Set `MATCH_E5_CONFIGS=False` to train the original four-candidate grid independently (100 fits). `EXACT_E5_SPLITS=True` preserves the logged splits in either mode. Do not change the grid in matched mode. The full reference grid appears in Grid_plan; Fold_schedule records only the planned fits' candidates.
+
+E1 instance BCE + hard vote; E3 patient BCE + mean embeddings; E4 patient BCE + mean/population SD; E5 patient BCE + gated attention; E8 patient BCE + independent global encoder and gated local MIL. E8 uses a second fold-fitted scaler and a 64D fused embedding. It has extra parameters and is not a pure pooling ablation. E5 includes the original entropy and frozen-uniform inference diagnostics; existing completed E5 results can be used without rerunning it.
+
+Each run writes its own timestamped results directory with Excel, CSV logs, checkpoint ensemble files, validation learning curves, mask, confusion matrix/ROC, running test metrics and attention files for E5/E8. Close Excel during runs. No augmentation. No persistent disk cache; bounded RAM cache retained. No automatic resumption. The reduced synthetic test report verifies software execution, not clinical performance or CUDA runtime.
+
+The fast matched comparison conditions all methods on E5's inner-validation hyperparameter choices, not on outer test labels. It is not equal-budget independent optimization and the cohort has already informed research decisions. Treat results as exploratory and seek independent validation. E3 must be trained independently to distinguish mean-MIL training from frozen uniform E5 inference.
+
+References: https://proceedings.mlr.press/v80/ilse18a.html ; https://aclanthology.org/D19-1002/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10388213/ ; https://arxiv.org/abs/1512.03385
