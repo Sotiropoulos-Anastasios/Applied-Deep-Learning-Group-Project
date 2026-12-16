@@ -6,25 +6,12 @@ import pandas as pd
 import h5py
 from sklearn.model_selection import StratifiedKFold
 
-# ======================================================
-# WINDOWS LOCAL PC CONFIGURATION
-# ======================================================
-
-PROJECT_ROOT = Path(
-    r"C:\Users\anest\Downloads\bispectrum"
-)
-
-RUN_FOLDER = PROJECT_ROOT / (
-    "epoch_bispectrum_2026-12-11_09-19-16_caueeg_old"
-)
-
+# Shared paths for local and cluster runs
 CODE_DIR = Path(__file__).resolve().parent
-
-DEMOGRAPHICS = Path(
-    r"C:\Users\anest\Downloads\demographics_combined.csv"
-)
-
-PERSON_MAP = CODE_DIR / "caueeg_person_map.csv"
+PROJECT_ROOT = Path(os.getenv('CAUEEG_PROJECT_ROOT', Path.home() / 'Downloads' / 'bispectrum'))
+RUN_FOLDER = Path(os.getenv('CAUEEG_RUN_FOLDER', PROJECT_ROOT / 'epoch_bispectrum_2026-12-11_09-19-16_caueeg_old'))
+DEMOGRAPHICS = Path(os.getenv('CAUEEG_DEMOGRAPHICS', CODE_DIR / 'demographics_combined.csv'))
+PERSON_MAP = Path(os.getenv('CAUEEG_PERSON_MAP', CODE_DIR / 'caueeg_person_map.csv'))
 
 GROUP_ORDER = ('Dementia', 'Normal', 'FTD')
 
