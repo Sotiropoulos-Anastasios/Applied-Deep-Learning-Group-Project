@@ -1,0 +1,91 @@
+candidate_id,layer_index,layer,output_shape,trainable_parameters
+C001,1,Input: ordered EEG electrodes,19 x 59 x 59,0
+C001,2,Residual 1: Conv2d 3x3 + ReLU + mask,8 x 59 x 59,1376
+C001,3,Residual 1: Conv2d 3x3 + mask,8 x 59 x 59,584
+C001,4,Residual 1: shortcut 1x1 projection (no bias),8 x 59 x 59,152
+C001,5,Residual 1: addition + ReLU + mask,8 x 59 x 59,0
+C001,6,Masked average pool 2x2,8 x 30 x 30,0
+C001,7,Residual 2: Conv2d 3x3 + ReLU + mask,16 x 30 x 30,1168
+C001,8,Residual 2: Conv2d 3x3 + mask,16 x 30 x 30,2320
+C001,9,Residual 2: shortcut 1x1 projection (no bias),16 x 30 x 30,128
+C001,10,Residual 2: addition + ReLU + mask,16 x 30 x 30,0
+C001,11,Masked average pool 2x2,16 x 15 x 15,0
+C001,12,Residual 3: Conv2d 3x3 + ReLU + mask,16 x 15 x 15,2320
+C001,13,Residual 3: Conv2d 3x3 + mask,16 x 15 x 15,2320
+C001,14,Residual 3: shortcut identity,16 x 15 x 15,0
+C001,15,Residual 3: addition + ReLU + mask,16 x 15 x 15,0
+C001,16,Masked average pool 2x2,16 x 8 x 8,0
+C001,17,Masked adaptive average pool,16 x 4 x 4,0
+C001,18,Flatten,256,0
+C001,19,Linear + ReLU embedding,32,8224
+C001,20,Global branch: Input: ordered EEG electrodes,19 x 59 x 59,0
+C001,21,Global branch: Residual 1: Conv2d 3x3 + ReLU + mask,8 x 59 x 59,1376
+C001,22,Global branch: Residual 1: Conv2d 3x3 + mask,8 x 59 x 59,584
+C001,23,Global branch: Residual 1: shortcut 1x1 projection (no bias),8 x 59 x 59,152
+C001,24,Global branch: Residual 1: addition + ReLU + mask,8 x 59 x 59,0
+C001,25,Global branch: Masked average pool 2x2,8 x 30 x 30,0
+C001,26,Global branch: Residual 2: Conv2d 3x3 + ReLU + mask,16 x 30 x 30,1168
+C001,27,Global branch: Residual 2: Conv2d 3x3 + mask,16 x 30 x 30,2320
+C001,28,Global branch: Residual 2: shortcut 1x1 projection (no bias),16 x 30 x 30,128
+C001,29,Global branch: Residual 2: addition + ReLU + mask,16 x 30 x 30,0
+C001,30,Global branch: Masked average pool 2x2,16 x 15 x 15,0
+C001,31,Global branch: Residual 3: Conv2d 3x3 + ReLU + mask,16 x 15 x 15,2320
+C001,32,Global branch: Residual 3: Conv2d 3x3 + mask,16 x 15 x 15,2320
+C001,33,Global branch: Residual 3: shortcut identity,16 x 15 x 15,0
+C001,34,Global branch: Residual 3: addition + ReLU + mask,16 x 15 x 15,0
+C001,35,Global branch: Masked average pool 2x2,16 x 8 x 8,0
+C001,36,Global branch: Masked adaptive average pool,16 x 4 x 4,0
+C001,37,Global branch: Flatten,256,0
+C001,38,Global branch: Linear + ReLU embedding,32,8224
+C001,39,Gated attention V: linear + tanh,E x 16,528
+C001,40,Gated attention U: linear + sigmoid,E x 16,528
+C001,41,Elementwise gate product,E x 16,0
+C001,42,Attention score w + softmax over instances,E,16
+C001,43,Attention-weighted patient embedding,32,0
+C001,44,Concatenate global and local embeddings,64,0
+C001,45,Dropout 0.25 + linear logit,3,195
+C002,1,Input: ordered EEG electrodes,19 x 59 x 59,0
+C002,2,Residual 1: Conv2d 5x5 + ReLU + mask,8 x 59 x 59,3808
+C002,3,Residual 1: Conv2d 5x5 + mask,8 x 59 x 59,1608
+C002,4,Residual 1: shortcut 1x1 projection (no bias),8 x 59 x 59,152
+C002,5,Residual 1: addition + ReLU + mask,8 x 59 x 59,0
+C002,6,Masked average pool 2x2,8 x 30 x 30,0
+C002,7,Residual 2: Conv2d 5x5 + ReLU + mask,16 x 30 x 30,3216
+C002,8,Residual 2: Conv2d 5x5 + mask,16 x 30 x 30,6416
+C002,9,Residual 2: shortcut 1x1 projection (no bias),16 x 30 x 30,128
+C002,10,Residual 2: addition + ReLU + mask,16 x 30 x 30,0
+C002,11,Masked average pool 2x2,16 x 15 x 15,0
+C002,12,Residual 3: Conv2d 5x5 + ReLU + mask,16 x 15 x 15,6416
+C002,13,Residual 3: Conv2d 5x5 + mask,16 x 15 x 15,6416
+C002,14,Residual 3: shortcut identity,16 x 15 x 15,0
+C002,15,Residual 3: addition + ReLU + mask,16 x 15 x 15,0
+C002,16,Masked average pool 2x2,16 x 8 x 8,0
+C002,17,Masked adaptive average pool,16 x 4 x 4,0
+C002,18,Flatten,256,0
+C002,19,Linear + ReLU embedding,32,8224
+C002,20,Global branch: Input: ordered EEG electrodes,19 x 59 x 59,0
+C002,21,Global branch: Residual 1: Conv2d 5x5 + ReLU + mask,8 x 59 x 59,3808
+C002,22,Global branch: Residual 1: Conv2d 5x5 + mask,8 x 59 x 59,1608
+C002,23,Global branch: Residual 1: shortcut 1x1 projection (no bias),8 x 59 x 59,152
+C002,24,Global branch: Residual 1: addition + ReLU + mask,8 x 59 x 59,0
+C002,25,Global branch: Masked average pool 2x2,8 x 30 x 30,0
+C002,26,Global branch: Residual 2: Conv2d 5x5 + ReLU + mask,16 x 30 x 30,3216
+C002,27,Global branch: Residual 2: Conv2d 5x5 + mask,16 x 30 x 30,6416
+C002,28,Global branch: Residual 2: shortcut 1x1 projection (no bias),16 x 30 x 30,128
+C002,29,Global branch: Residual 2: addition + ReLU + mask,16 x 30 x 30,0
+C002,30,Global branch: Masked average pool 2x2,16 x 15 x 15,0
+C002,31,Global branch: Residual 3: Conv2d 5x5 + ReLU + mask,16 x 15 x 15,6416
+C002,32,Global branch: Residual 3: Conv2d 5x5 + mask,16 x 15 x 15,6416
+C002,33,Global branch: Residual 3: shortcut identity,16 x 15 x 15,0
+C002,34,Global branch: Residual 3: addition + ReLU + mask,16 x 15 x 15,0
+C002,35,Global branch: Masked average pool 2x2,16 x 8 x 8,0
+C002,36,Global branch: Masked adaptive average pool,16 x 4 x 4,0
+C002,37,Global branch: Flatten,256,0
+C002,38,Global branch: Linear + ReLU embedding,32,8224
+C002,39,Gated attention V: linear + tanh,E x 16,528
+C002,40,Gated attention U: linear + sigmoid,E x 16,528
+C002,41,Elementwise gate product,E x 16,0
+C002,42,Attention score w + softmax over instances,E,16
+C002,43,Attention-weighted patient embedding,32,0
+C002,44,Concatenate global and local embeddings,64,0
+C002,45,Dropout 0.25 + linear logit,3,195

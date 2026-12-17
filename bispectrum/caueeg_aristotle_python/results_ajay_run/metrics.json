@@ -1,0 +1,15 @@
+{
+  "n": 741,
+  "accuracy": 0.7435897435897436,
+  "balanced_accuracy": 0.4978246476875059,
+  "roc_auc": 0.6747667436222745,
+  "average_precision": 0.5200093267669552,
+  "f1": 0.49349911006450825,
+  "mcc": 0.4757809373581232,
+  "sensitivity_Dementia": 0.6907216494845361,
+  "specificity_Dementia": 0.7977777777777778,
+  "sensitivity_FTD": 0.0,
+  "specificity_FTD": 1.0,
+  "sensitivity_Normal": 0.8027522935779816,
+  "specificity_Normal": 0.6754098360655738
+}

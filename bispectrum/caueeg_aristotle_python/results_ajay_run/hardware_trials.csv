@@ -1,0 +1,2 @@
+device,block,instances,chunk,checkpoint,amp,status,peak_reserved_MiB,seconds
+cuda,4,37,37,False,True,ok,88.0,3.188

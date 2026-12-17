@@ -1,0 +1,5 @@
+block,seconds,min_instances,max_instances,max_dense_input_MiB,all_patients_eligible
+1,8,23,149,37.59,True
+2,16,11,74,18.67,True
+4,32,5,37,9.34,True
+8,64,2,18,4.54,True
