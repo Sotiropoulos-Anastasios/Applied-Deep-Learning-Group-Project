@@ -1,0 +1,2 @@
+n,accuracy,balanced_accuracy,roc_auc,average_precision,f1,mcc,sensitivity,specificity,tn,fp,fn,tp
+65,0.8,0.8027,0.8391,0.9039,0.8116,0.6019,0.7778,0.8276,24,5,8,28
