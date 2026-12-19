@@ -94,6 +94,59 @@ Details are in [`psd_cnn/README.md`](psd_cnn/README.md).
 **Track 3, bispectrum.** The notebooks are in `bispectrum/ahepa_bispectrum_DL2/` (AHEPA) and
 `bispectrum/caueeg_aristotle_python/` (CAUEEG). Each folder has its own README with the run order.
 
+### How the bispectrum model works
+
+The power spectrum measures how much power the EEG contains at each frequency. The bispectrum
+asks a related question. Do the phases at two frequencies line up consistently with the phase
+at their sum? For example, one entry in a bispectrum measures the interaction between 6 Hz,
+10 Hz and 16 Hz.
+
+For AHEPA, we use two views of each person's EEG. One residual CNN looks at the whole recording.
+A second CNN looks at 32-second blocks, each formed by averaging four consecutive 8-second
+complex bispectra before taking the magnitude. Gated attention learns how much weight to give
+each block. We combine the two views to make one prediction per person. This approach is
+called multiple-instance learning (MIL).
+
+### Explore the bispectrum experiments
+
+**See the AHEPA results without EEG data.** Each row below links to an independent notebook
+and its saved results. The scores combine held-out predictions across the five outer folds.
+The three-class AUROC is the macro average of the three one-vs-rest scores.
+
+| AHEPA notebook | Subjects | BA | AUROC | Saved results |
+| :-- | --: | --: | --: | :-- |
+| [AD vs CN](bispectrum/ahepa_bispectrum_DL2/notebooks/AHEPA_AD_vs_CN.ipynb) | 65 | 0.882 | 0.884 | [CSV](bispectrum/ahepa_bispectrum_DL2/results/AHEPA_AD_vs_CN.csv) |
+| [FTD vs CN](bispectrum/ahepa_bispectrum_DL2/notebooks/AHEPA_FTD_vs_CN.ipynb) | 52 | 0.714 | 0.780 | [CSV](bispectrum/ahepa_bispectrum_DL2/results/AHEPA_FTD_vs_CN.csv) |
+| [AD vs FTD](bispectrum/ahepa_bispectrum_DL2/notebooks/AHEPA_AD_vs_FTD.ipynb) | 59 | 0.644 | 0.647 | [CSV](bispectrum/ahepa_bispectrum_DL2/results/AHEPA_AD_vs_FTD.csv) |
+| [AD vs FTD vs CN](bispectrum/ahepa_bispectrum_DL2/notebooks/AHEPA_AD_vs_FTD_vs_CN.ipynb) | 88 | 0.618 | 0.738 | [CSV](bispectrum/ahepa_bispectrum_DL2/results/AHEPA_AD_vs_FTD_vs_CN.csv) |
+
+**Try a notebook without EEG data.** From the repository root, run the following commands.
+
+```bash
+cd bispectrum/ahepa_bispectrum_DL2
+python -m pip install -r requirements.txt
+python -m jupyterlab
+```
+
+Open `notebooks/AHEPA_AD_vs_CN.ipynb`, leave `SMOKE_TEST = True` and run all cells.
+This short run uses synthetic data to check that the code works. Its scores have no clinical meaning.
+
+**Reproduce an AHEPA experiment.** The notebooks read precomputed complex bispectra in HDF5
+files. The preprocessed EEG recordings alone are insufficient. Follow the
+[data guide](bispectrum/ahepa_bispectrum_DL2/data/README.md) to place the exports under
+`data/` or set `AHEPA_RUN_DIR` to their location before starting Jupyter. Set
+`SMOKE_TEST = False`, restart the kernel and run your chosen notebook from the top.
+The [AHEPA README](bispectrum/ahepa_bispectrum_DL2/README.md) explains the patient splits,
+model selection and how to interpret the figures.
+
+**Compare models.** The [AHEPA experiments](bispectrum/ahepa_bispectrum_DL2/experiments/README.md)
+explore what changes when we replace attention with voting or averaging, vary the block duration,
+or use Transformers to model electrodes and frequency pairs. These experiments are optional.
+
+**Run the CAUEEG experiments.** Start with the [CAUEEG folder](bispectrum/caueeg_aristotle_python/)
+for its dataset-specific setup and notebook order. The zero-shot result above measures how well
+a model trained on CAUEEG distinguishes AD from CN at AHEPA without fine-tuning on AHEPA.
+
 ## Datasets
 
 The project uses three dataset collections, with raw and preprocessed versions identified for each.
