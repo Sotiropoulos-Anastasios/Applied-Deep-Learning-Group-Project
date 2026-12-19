@@ -147,6 +147,18 @@ or use Transformers to model electrodes and frequency pairs. These experiments a
 for its dataset-specific setup and notebook order. The zero-shot result above measures how well
 a model trained on CAUEEG distinguishes AD from CN at AHEPA without fine-tuning on AHEPA.
 
+**Track 3, executed AHEPA notebooks.** Open any run below to see the original held-out
+scores, confusion matrix, learning curves and electrode maps without installing Python or
+downloading EEG data. The letters identify independent tasks. BA and AUROC are pooled
+across the five outer folds.
+
+| Run | Saved notebook | Subjects | BA | AUROC |
+| :-- | :-- | --: | --: | --: |
+| 06a | [AD vs CN](bispectrum/ahepa_bispectrum_DL2/executed_notebooks/06a_AHEPA_AD_vs_CN_executed.ipynb) | 65 | 0.882 | 0.884 |
+| 06b | [FTD vs CN](bispectrum/ahepa_bispectrum_DL2/executed_notebooks/06b_AHEPA_FTD_vs_CN_executed.ipynb) | 52 | 0.714 | 0.780 |
+| 06c | [AD vs FTD](bispectrum/ahepa_bispectrum_DL2/executed_notebooks/06c_AHEPA_AD_vs_FTD_executed.ipynb) | 59 | 0.644 | 0.647 |
+| 06d | [AD vs FTD vs CN](bispectrum/ahepa_bispectrum_DL2/executed_notebooks/06d_AHEPA_AD_vs_FTD_vs_CN_executed.ipynb) | 88 | 0.618 | 0.738 |
+
 ## Datasets
 
 The project uses three dataset collections, with raw and preprocessed versions identified for each.
