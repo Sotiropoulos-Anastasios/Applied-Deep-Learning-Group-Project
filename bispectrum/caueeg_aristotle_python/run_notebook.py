@@ -8,10 +8,10 @@ from nbclient import NotebookClient
 p=argparse.ArgumentParser()
 p.add_argument('notebook',type=Path)
 p.add_argument('--output-dir',type=Path,default=None)
-p.add_argument('--kernel',default='caueeg')
+p.add_argument('--kernel',default='python3')
 a=p.parse_args()
 source=a.notebook.resolve(); code=source.parent
-outroot=a.output_dir or code/'executed_notebooks'
+outroot=a.output_dir or code.parent/'local_runs'
 job=os.environ.get('SLURM_JOB_ID','interactive')
 stamp=datetime.now().strftime('%Y%m%d_%H%M%S_%f')
 outdir=outroot/f'{source.stem}_{job}_{stamp}';outdir.mkdir(parents=True,exist_ok=False)

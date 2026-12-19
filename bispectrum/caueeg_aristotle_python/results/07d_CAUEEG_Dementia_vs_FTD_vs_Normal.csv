@@ -1,0 +1,2 @@
+n,accuracy,balanced_accuracy,roc_auc,average_precision,f1,mcc,sensitivity_Dementia,specificity_Dementia,sensitivity_FTD,specificity_FTD,sensitivity_Normal,specificity_Normal
+741,0.7436,0.4978,0.6748,0.52,0.4935,0.4758,0.6907,0.7978,0.0,1.0,0.8028,0.6754
