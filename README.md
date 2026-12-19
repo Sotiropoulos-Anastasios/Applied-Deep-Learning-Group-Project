@@ -45,7 +45,7 @@ Balanced accuracy (BA) and AUROC per subject. The complete tables are in the rep
 | :-- | :-- |
 | `01_CEEDNet.ipynb` | Track 1: CEEDNet on raw EEG |
 | `02_CBraMod.ipynb`, `02_CBraMod_caueeg.ipynb` | Track 1: CBraMod linear probing and fine-tuning |
-| `04_Welch_PSD_CNN.ipynb` | Track 2: PSD features and models, step by step |
+| `04_Welch_PSD_CNN.ipynb` | Track 2: Welch PSD feature extraction and caching (the models are in `psd_cnn/`) |
 | `04b_PSD_CNN_results.ipynb` | Track 2: **demo notebook**, loads saved results, needs no EEG data |
 | `psd_cnn/` | Track 2: code package and its own [README](psd_cnn/README.md) |
 | `bispectrum/` | Track 3: bispectrum features, MIL models and analysis notebooks (see the READMEs inside) |
