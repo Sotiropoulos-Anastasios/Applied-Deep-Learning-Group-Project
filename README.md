@@ -167,8 +167,6 @@ so the subject-level description in the overview does not apply to these archive
 | Run | Clean notebook | Saved output | Accuracy | BA | AUROC |
 | :-- | :-- | :-- | --: | --: | --: |
 | 07a | [Dementia vs Normal](bispectrum/caueeg_aristotle_python/notebooks/07a_CAUEEG_Dementia_vs_Normal.ipynb) | [View run](bispectrum/caueeg_aristotle_python/executed_notebooks/07a_CAUEEG_Dementia_vs_Normal_executed.ipynb) | 0.7964 | 0.7828 | 0.8621 |
-| 07b | [FTD vs Normal](bispectrum/caueeg_aristotle_python/notebooks/07b_CAUEEG_FTD_vs_Normal.ipynb) | No saved output | — | — | — |
-| 07c | [Dementia vs FTD](bispectrum/caueeg_aristotle_python/notebooks/07c_CAUEEG_Dementia_vs_FTD.ipynb) | No saved output | — | — | — |
 | 07d | [Dementia vs FTD vs Normal](bispectrum/caueeg_aristotle_python/notebooks/07d_CAUEEG_Dementia_vs_FTD_vs_Normal.ipynb) | [View run](bispectrum/caueeg_aristotle_python/executed_notebooks/07d_CAUEEG_Dementia_vs_FTD_vs_Normal_executed.ipynb) | 0.7436 | 0.4978 | 0.6748 |
 
 07a evaluated 727 recordings and 07d evaluated 741. The three-class model identified
