@@ -8,10 +8,10 @@ from sklearn.model_selection import StratifiedKFold
 
 # Shared paths for local and cluster runs
 CODE_DIR = Path(__file__).resolve().parent
-PROJECT_ROOT = Path(os.getenv('CAUEEG_PROJECT_ROOT', Path.home() / 'Downloads' / 'bispectrum'))
-RUN_FOLDER = Path(os.getenv('CAUEEG_RUN_FOLDER', PROJECT_ROOT / 'epoch_bispectrum_2026-12-11_09-19-16_caueeg_old'))
-DEMOGRAPHICS = Path(os.getenv('CAUEEG_DEMOGRAPHICS', CODE_DIR / 'demographics_combined.csv'))
-PERSON_MAP = Path(os.getenv('CAUEEG_PERSON_MAP', CODE_DIR / 'caueeg_person_map.csv'))
+PROJECT_ROOT = Path(os.getenv('CAUEEG_PROJECT_ROOT', CODE_DIR))
+RUN_FOLDER = Path(os.getenv('CAUEEG_RUN_FOLDER', CODE_DIR / 'data' / 'epoch_bispectrum_2026-12-11_09-19-16_caueeg_old'))
+DEMOGRAPHICS = Path(os.getenv('CAUEEG_DEMOGRAPHICS', CODE_DIR / 'data' / 'demographics_combined.csv'))
+PERSON_MAP = Path(os.getenv('CAUEEG_PERSON_MAP', CODE_DIR / 'data' / 'caueeg_person_map.csv'))
 
 GROUP_ORDER = ('Dementia', 'Normal', 'FTD')
 
@@ -102,7 +102,7 @@ def make_fivefold(master, task, seed=42):
         tables[fold]=t
     return d,tables,pd.DataFrame(audit)
 
-OFFICIAL_SPLIT = Path(os.environ.get('CAUEEG_OFFICIAL_SPLIT','/home/e/eczss/EEG_DATASETS/caueeg-dataset/dementia-no-overlap.json'))
+OFFICIAL_SPLIT = Path(os.environ.get('CAUEEG_OFFICIAL_SPLIT',CODE_DIR / 'data' / 'dementia-no-overlap.json'))
 
 def official_holdout(run, task, split_path=OFFICIAL_SPLIT):
     """Use the dataset authors' published no-overlap split. Unit = recording.
@@ -148,7 +148,7 @@ def official_holdout(run, task, split_path=OFFICIAL_SPLIT):
     return d,{0:d.copy()},pd.DataFrame(audit)
 
 
-SPLIT_DIR = Path(os.environ.get('CAUEEG_SPLIT_DIR', str(CODE_DIR / 'caueeg_splits')))
+SPLIT_DIR = Path(os.environ.get('CAUEEG_SPLIT_DIR', str(CODE_DIR / 'data' / 'caueeg_splits')))
 
 def _read_expanded_fivefold(run, task, split_dir=SPLIT_DIR):
     """Read exact CAUEEG assignments, never infer identities from numeric IDs.
@@ -267,8 +267,8 @@ def read_collaborator_fivefold(run, task, split_dir=SPLIT_DIR):
             raise ValueError(f'Invalid split file {f}')
         b = m.set_index('person_key').sort_index(); t = t.set_index('person_key').sort_index()
         expected = np.where(b.fold==i,'test',np.where(b.fold==(i+1)%5,'val','train'))
-        if (not b.index.equals(t.index) or not b.label.equals(t.label) or
-            not b.fold.equals(t.fold) or not np.array_equal(expected,t.split.to_numpy())):
+        if (not b.index.equals(t.index) or not np.array_equal(b.label.to_numpy(), t.label.to_numpy()) or
+            not np.array_equal(b.fold.to_numpy(), t.fold.to_numpy()) or not np.array_equal(expected,t.split.to_numpy())):
             raise ValueError(f'{f} does not preserve the collaborator master rotation')
     if not DEMOGRAPHICS.is_file():
         raise FileNotFoundError(f'Missing MATLAB ID crosswalk: {DEMOGRAPHICS}')

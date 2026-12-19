@@ -159,6 +159,21 @@ across the five outer folds.
 | 06c | [AD vs FTD](bispectrum/ahepa_bispectrum_DL2/executed_notebooks/06c_AHEPA_AD_vs_FTD_executed.ipynb) | 59 | 0.644 | 0.647 |
 | 06d | [AD vs FTD vs CN](bispectrum/ahepa_bispectrum_DL2/executed_notebooks/06d_AHEPA_AD_vs_FTD_vs_CN_executed.ipynb) | 88 | 0.618 | 0.738 |
 
+**Track 3, CAUEEG bispectrum notebooks.** The [CAUEEG guide](bispectrum/caueeg_aristotle_python/README.md)
+covers setup and data access. Open a saved run for the original plots and pooled metrics.
+These two E8 runs used recording-level folds. The logs could not verify independence by person,
+so the subject-level description in the overview does not apply to these archives.
+
+| Run | Clean notebook | Saved output | Accuracy | BA | AUROC |
+| :-- | :-- | :-- | --: | --: | --: |
+| 07a | [Dementia vs Normal](bispectrum/caueeg_aristotle_python/notebooks/07a_CAUEEG_Dementia_vs_Normal.ipynb) | [View run](bispectrum/caueeg_aristotle_python/executed_notebooks/07a_CAUEEG_Dementia_vs_Normal_executed.ipynb) | 0.7964 | 0.7828 | 0.8621 |
+| 07b | [FTD vs Normal](bispectrum/caueeg_aristotle_python/notebooks/07b_CAUEEG_FTD_vs_Normal.ipynb) | No saved output | — | — | — |
+| 07c | [Dementia vs FTD](bispectrum/caueeg_aristotle_python/notebooks/07c_CAUEEG_Dementia_vs_FTD.ipynb) | No saved output | — | — | — |
+| 07d | [Dementia vs FTD vs Normal](bispectrum/caueeg_aristotle_python/notebooks/07d_CAUEEG_Dementia_vs_FTD_vs_Normal.ipynb) | [View run](bispectrum/caueeg_aristotle_python/executed_notebooks/07d_CAUEEG_Dementia_vs_FTD_vs_Normal_executed.ipynb) | 0.7436 | 0.4978 | 0.6748 |
+
+07a evaluated 727 recordings and 07d evaluated 741. The three-class model identified
+0 of 14 FTD recordings. The dashes indicate that the source notebooks had no saved outputs.
+
 ## Datasets
 
 The project uses three dataset collections, with raw and preprocessed versions identified for each.
