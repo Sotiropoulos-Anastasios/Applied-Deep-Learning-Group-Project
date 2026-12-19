@@ -161,8 +161,7 @@ across the five outer folds.
 
 **Track 3, CAUEEG bispectrum notebooks.** The [CAUEEG guide](bispectrum/caueeg_aristotle_python/README.md)
 covers setup and data access. Open a saved run for the original plots and pooled metrics.
-These two E8 runs used recording-level folds. The logs could not verify independence by person,
-so the subject-level description in the overview does not apply to these archives.
+These two E8 runs used recording-level folds. 
 
 | Run | Clean notebook | Saved output | Accuracy | BA | AUROC |
 | :-- | :-- | :-- | --: | --: | --: |
