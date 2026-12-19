@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/*
+!data/README.md
+mil_results/
+synthetic_results/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.set
+*.fdt
+*.edf
+*.zip
